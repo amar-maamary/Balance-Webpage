@@ -1,0 +1,71 @@
+body{
+    background-color: rgb(174, 210, 252);
+}
+/*CONTAINER OF ALL THE APP*/
+.container{
+    display: block;
+    margin: auto;
+    margin-top: 20px;
+}
+h1{
+    text-align: center;
+    color: rgb(109, 157, 212);
+}
+
+/*======= INPUTS PART =======*/
+.inputs{
+    display: grid; 
+    grid-template: auto /auto auto;
+    column-gap: 50px;
+    margin-top: 50px;
+}
+.alert{
+    font-size: 2vw !important;
+    color:rgb(109, 157, 212)!important;
+}
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+    box-shadow: none;
+    border-color: #ced4da;
+    outline: none;
+    }
+.budget-shadow:focus{
+    box-shadow: 0 0 20px rgb(95, 95, 233);
+}
+#calculate-btn:hover{
+    box-shadow: 0 0 20px rgb(95, 95, 233);
+}
+.expense-shadow:focus {
+    box-shadow: 0 0 20px rgb(228, 128, 128) !important;
+}
+#expense-btn:hover{
+    box-shadow: 0 0 20px rgb(228, 128, 128) !important;
+
+}
+.btn{
+    color: rgb(131, 131, 131);
+    margin-top: 20px;
+}
+
+/*======= CALCULATION PART =====*/
+.calculation{
+    display: grid;
+    margin-top: 8%;
+    grid-template: auto/ auto auto auto;
+    text-align: center;
+}
+.bi-wallet2{
+    font-size: 4vw;
+    color: rgb(109, 157, 212);
+}
+.bi-cash-coin{
+    font-size: 4vw;
+    color: rgb(228, 128, 128); 
+}
+.bi-bank{
+    font-size: 4vw;
+    color: rgb(75, 134, 201);
+}
+
+

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Budget App</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+    <div class="container">
+      <h1>BUDGET APP</h1>
+      <div class="inputs">
+
+        <!-- Budget -->
+        <div>
+          <!-- bootstrap -->
+          <div class="budget alert alert-primary">BUDGET</div>
+          <form>
+            <h5>Please Enter Your Budget</h5>
+            <div class="form-group">
+              <input type="number" class="form-control budget-shadow" id="budget-value"> <!-- the type number for the arrows-->
+            </div>
+            <button type="button" class="btn alert-primary" id="calculate-btn">Calculate</button>
+          </form>
+        </div>
+    
+
+        <!-- Expense -->
+        <div>
+          <!-- bootstrap -->
+          <div class="alert alert-danger">EXPENSE</div>
+          <form>
+            <!-- <h5>Please Enter Your Expense</h5>
+            <div class="form-group">
+              <input type="text" class="form-control expense-shadow" list="datalistOptions">
+              <datalist id="datalistOptions">
+                <option value="Fixing The Car">
+                <option value="Rent">
+                <option value="Taxes">
+                <option value="Buying The Medicals"> 
+              </datalist>
+            </div> -->
+            <h5>Please Enter Expense Amount</h5>
+            <div class="form-group">
+              <input type="number" class="form-control expense-shadow" id="expense-value">
+            </div>
+            <button type="button" class="btn alert-danger" id="expense-btn">Add Expense</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Calculation -->
+      <div class="calculation">
+        <!-- Budget -->
+        <div>
+          <h2>Budget</h2>
+          <i class="bi bi-wallet2"></i>
+          <h3><span id="budget-calc">0</span> $</h3>
+        </div>
+      
+        <!-- Expense -->
+        <div>
+          <h2>Expense</h2>
+          <i class="bi bi-cash-coin"></i>
+          <h3><span id="expense-calc">0</span> $</h3>
+        </div>
+
+        <!-- Balance -->
+        <div>
+          <h2>Balance</h2>
+          <i class="bi bi-bank"></i>
+          <h3 id="balance-style"><span id="balance-calc">0</span> $</h3>
+        </div>
+
+      </div>
+
+    </div>
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+
+</html>
